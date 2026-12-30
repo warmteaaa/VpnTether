@@ -1,0 +1,30 @@
+# 运行时数据：包含本机网络、代理备份、防火墙备份、日志和暂停状态
+/data/
+
+# 自带 ADB 与大型二进制依赖（发布包/Release 附件处理）
+/adb/
+*.dll
+!VpnTether.exe
+
+# 构建产物与发布包
+/release-*/
+*.zip
+*.7z
+*.rar
+/bin/
+/obj/
+.vs/
+
+# 日志和临时文件
+*.log
+*.tmp
+*.bak
+*.old
+
+# 本机/编辑器文件
+Thumbs.db
+desktop.ini
+.DS_Store
+*.user
+.idea/
+.vscode/
